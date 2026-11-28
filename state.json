@@ -2,28 +2,28 @@
   "traders": [
     {
       "address": "0xec48794d7ad819a633471858f1ceafee1d7d1121",
-      "account_value": 652019.941938,
-      "month_roi": 0.9467916974
+      "account_value": 650530.048019,
+      "month_roi": 0.9846485325
     },
     {
       "address": "0x3ea8b09da72972e953541500721803a187526da6",
-      "account_value": 821787.6115880001,
-      "month_roi": 0.1421192245
+      "account_value": 805401.784961,
+      "month_roi": 0.1299404912
     },
     {
       "address": "0xbe3f79ae0ab3294aaa3230c1155e912c05b6a55b",
-      "account_value": 1822340.593824,
-      "month_roi": 0.1747015787
+      "account_value": 1815458.533303,
+      "month_roi": 0.183522665
     },
     {
       "address": "0x7b1113048c8ba09050a70720d2aafe2ef581f7d8",
-      "account_value": 146131.444689,
-      "month_roi": 0.2527775175
+      "account_value": 143705.130404,
+      "month_roi": 0.1125720798
     },
     {
       "address": "0x92d3acdf0484a6a8baf6fe3676b23af7cdbdbc98",
-      "account_value": 236329.431948,
-      "month_roi": 0.2848362971
+      "account_value": 235437.44759,
+      "month_roi": 0.2846343036
     }
   ],
   "snapshots": {
@@ -431,7 +431,7 @@
     }
   ],
   "realized_pnl": -197.9283723362658,
-  "updated": "2026-11-28T17:25:25+00:00",
+  "updated": "2026-11-28T17:29:13+00:00",
   "history": [
     {
       "t": "2026-10-18T17:04:23+00:00",
