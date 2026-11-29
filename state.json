@@ -80,9 +80,8 @@
     },
     "0x0f6de061b4e35495d30aad19adb67eb8d380a743": {},
     "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d": {
-      "ETH": -3.3133,
-      "SOL": -80.64,
-      "HYPE": 175.71
+      "0G": -6184.0,
+      "MON": -60049.0
     },
     "0x3cc1ff35f6acef01e406f2a992cb3851923237ef": {},
     "0xcb02837caaee310c178501855b63bf7f4f4b1f8b": {},
@@ -93,7 +92,7 @@
       "HYPE": 2099.84
     }
   },
-  "cash": 5934.060055461473,
+  "cash": 4053.1453919411515,
   "positions": {
     "0x37331441dd5aba9f15110d764218d4d4dc0c649a:HYPE": {
       "coin": "HYPE",
@@ -122,6 +121,20 @@
       "entry_px": 407.67,
       "notional": 936.5261845074115,
       "trader": "0xbe3f79ae0ab3294aaa3230c1155e912c05b6a55b"
+    },
+    "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d:0G": {
+      "coin": "0G",
+      "qty": -9329.008349966878,
+      "entry_px": 0.10081,
+      "notional": 940.457331760161,
+      "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
+    },
+    "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d:MON": {
+      "coin": "MON",
+      "qty": -100197.88320479021,
+      "entry_px": 0.009386,
+      "notional": 940.457331760161,
+      "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
     }
   },
   "trades": [
@@ -428,10 +441,26 @@
       "pnl": 9.22,
       "trader": "0xbe3f79ae0ab3294aaa3230c1155e912c05b6a55b",
       "why": "trader closed"
+    },
+    {
+      "t": "2026-11-29T17:45:18+00:00",
+      "action": "SHORT",
+      "coin": "0G",
+      "px": 0.10081,
+      "notional": 940.46,
+      "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
+    },
+    {
+      "t": "2026-11-29T17:45:18+00:00",
+      "action": "SHORT",
+      "coin": "MON",
+      "px": 0.009386,
+      "notional": 940.46,
+      "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
     }
   ],
   "realized_pnl": -197.9283723362658,
-  "updated": "2026-11-29T17:43:42+00:00",
+  "updated": "2026-11-29T17:45:18+00:00",
   "history": [
     {
       "t": "2026-10-18T17:04:23+00:00",
