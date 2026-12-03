@@ -52,7 +52,6 @@
     "0x7b72d9d0d0b09130f260a5e1e0b06585ff4f0273": {},
     "0xd1720e80f9820a1e980e5f5f1b644cde257b6bf0": {},
     "0xbe3f79ae0ab3294aaa3230c1155e912c05b6a55b": {
-      "BTC": 11.67583,
       "XMR": 423.663
     },
     "0xfe106cc52747165a65a51d1697132aff03bd9e08": {},
@@ -99,7 +98,7 @@
       "HYPE": 2099.84
     }
   },
-  "cash": 0.0,
+  "cash": 948.8269301287653,
   "positions": {
     "0x37331441dd5aba9f15110d764218d4d4dc0c649a:HYPE": {
       "coin": "HYPE",
@@ -135,13 +134,6 @@
       "entry_px": 0.009386,
       "notional": 940.457331760161,
       "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
-    },
-    "0xbe3f79ae0ab3294aaa3230c1155e912c05b6a55b:BTC": {
-      "coin": "BTC",
-      "qty": 0.016502342405690176,
-      "entry_px": 57384.0,
-      "notional": 946.9704166081251,
-      "trader": "0xbe3f79ae0ab3294aaa3230c1155e912c05b6a55b"
     },
     "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d:FARTCOIN": {
       "coin": "FARTCOIN",
@@ -624,10 +616,19 @@
       "px": 0.02455,
       "notional": 447.1,
       "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
+    },
+    {
+      "t": "2026-12-03T06:40:19+00:00",
+      "action": "SELL",
+      "coin": "BTC",
+      "px": 57496.5,
+      "pnl": 1.86,
+      "trader": "0xbe3f79ae0ab3294aaa3230c1155e912c05b6a55b",
+      "why": "trader closed"
     }
   ],
-  "realized_pnl": -18.923104772290973,
-  "updated": "2026-12-03T06:35:18+00:00",
+  "realized_pnl": -17.066591251650827,
+  "updated": "2026-12-03T06:40:20+00:00",
   "history": [
     {
       "t": "2026-10-18T17:04:23+00:00",
