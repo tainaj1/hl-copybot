@@ -101,11 +101,9 @@
       "XPL": -100000.0,
       "LIT": -3835.0
     },
-    "0x736dde3e0f5c588ddc53ad7f0f65667c0cca2801": {
-      "BTC": 0.01208
-    }
+    "0x736dde3e0f5c588ddc53ad7f0f65667c0cca2801": {}
   },
-  "cash": 60.52385639610816,
+  "cash": 910.0195766364943,
   "positions": {
     "0x37331441dd5aba9f15110d764218d4d4dc0c649a:HYPE": {
       "coin": "HYPE",
@@ -176,13 +174,6 @@
       "entry_px": 0.02455,
       "notional": 447.0978520007484,
       "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
-    },
-    "0x736dde3e0f5c588ddc53ad7f0f65667c0cca2801:BTC": {
-      "coin": "BTC",
-      "qty": 0.016189968081881938,
-      "entry_px": 54867.5,
-      "notional": 888.3030737326571,
-      "trader": "0x736dde3e0f5c588ddc53ad7f0f65667c0cca2801"
     }
   },
   "trades": [
@@ -647,10 +638,19 @@
       "px": 54867.5,
       "notional": 888.3,
       "trader": "0x736dde3e0f5c588ddc53ad7f0f65667c0cca2801"
+    },
+    {
+      "t": "2026-12-03T18:10:20+00:00",
+      "action": "SELL",
+      "coin": "BTC",
+      "px": 52470.5,
+      "pnl": -38.81,
+      "trader": "0x736dde3e0f5c588ddc53ad7f0f65667c0cca2801",
+      "why": "trader closed"
     }
   ],
-  "realized_pnl": -17.066591251650827,
-  "updated": "2026-12-03T18:05:18+00:00",
+  "realized_pnl": -55.87394474392183,
+  "updated": "2026-12-03T18:10:20+00:00",
   "history": [
     {
       "t": "2026-10-18T17:04:23+00:00",
