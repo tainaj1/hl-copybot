@@ -80,16 +80,17 @@
     },
     "0x0f6de061b4e35495d30aad19adb67eb8d380a743": {},
     "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d": {
-      "SUI": -96.5,
-      "WLD": -262.8,
-      "ZRO": -64.2,
-      "STRK": -2205.7,
-      "ENA": -718.0,
-      "HYPE": 8.27,
-      "FARTCOIN": -744.7,
-      "XPL": -1548.0,
-      "0G": -8743.0,
-      "MON": -95491.0
+      "ETH": -0.0179,
+      "SOL": -0.45,
+      "SUI": -45.1,
+      "WLD": -131.4,
+      "ZRO": -35.2,
+      "STRK": -640.3,
+      "ENA": -289.0,
+      "HYPE": 4.38,
+      "FARTCOIN": -469.5,
+      "XPL": -884.0,
+      "MON": -3205.0
     },
     "0x3cc1ff35f6acef01e406f2a992cb3851923237ef": {},
     "0xcb02837caaee310c178501855b63bf7f4f4b1f8b": {},
@@ -107,7 +108,7 @@
       "ETH": -500.0
     }
   },
-  "cash": 921.954404002066,
+  "cash": 1168.8781012091,
   "positions": {
     "0x37331441dd5aba9f15110d764218d4d4dc0c649a:HYPE": {
       "coin": "HYPE",
@@ -129,13 +130,6 @@
       "entry_px": 407.67,
       "notional": 936.5261845074115,
       "trader": "0xbe3f79ae0ab3294aaa3230c1155e912c05b6a55b"
-    },
-    "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d:0G": {
-      "coin": "0G",
-      "qty": -9329.008349966878,
-      "entry_px": 0.10081,
-      "notional": 940.457331760161,
-      "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
     },
     "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d:MON": {
       "coin": "MON",
@@ -177,6 +171,13 @@
       "qty": -18211.725132413376,
       "entry_px": 0.02455,
       "notional": 447.0978520007484,
+      "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
+    },
+    "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d:SOL": {
+      "coin": "SOL",
+      "qty": -14.914374058739432,
+      "entry_px": 61.8165,
+      "notional": 921.954404002066,
       "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
     }
   },
@@ -668,10 +669,27 @@
       "pnl": 11.93,
       "trader": "0xec48794d7ad819a633471858f1ceafee1d7d1121",
       "why": "trader closed"
+    },
+    {
+      "t": "2026-12-06T17:50:24+00:00",
+      "action": "SHORT",
+      "coin": "SOL",
+      "px": 61.8165,
+      "notional": 921.95,
+      "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
+    },
+    {
+      "t": "2026-12-06T17:50:24+00:00",
+      "action": "COVER",
+      "coin": "0G",
+      "px": 0.076325,
+      "pnl": 228.42,
+      "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d",
+      "why": "trader closed"
     }
   ],
-  "realized_pnl": -43.93911737835022,
-  "updated": "2026-12-06T17:49:11+00:00",
+  "realized_pnl": 184.48165207058872,
+  "updated": "2026-12-06T17:50:24+00:00",
   "history": [
     {
       "t": "2026-10-18T17:04:23+00:00",
