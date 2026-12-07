@@ -104,13 +104,16 @@
       "XPL": -100000.0,
       "LIT": -3835.0
     },
-    "0x736dde3e0f5c588ddc53ad7f0f65667c0cca2801": {},
+    "0x736dde3e0f5c588ddc53ad7f0f65667c0cca2801": {
+      "BTC": -0.01026,
+      "HYPE": -39.66
+    },
     "0x7f1e97d8eb3ddb8659cb59d611becc438f89b7a2": {
       "BTC": -25.0,
       "ETH": -500.0
     }
   },
-  "cash": 199.2929376428824,
+  "cash": 0.0,
   "positions": {
     "0x37331441dd5aba9f15110d764218d4d4dc0c649a:HYPE": {
       "coin": "HYPE",
@@ -188,6 +191,13 @@
       "entry_px": 62.1765,
       "notional": 969.5851635662175,
       "trader": "0x304b67d1ecde92cdbf931b707744f0087e0a322a"
+    },
+    "0x736dde3e0f5c588ddc53ad7f0f65667c0cca2801:HYPE": {
+      "coin": "HYPE",
+      "qty": -3.4297283077551506,
+      "entry_px": 58.1075,
+      "notional": 199.2929376428824,
+      "trader": "0x736dde3e0f5c588ddc53ad7f0f65667c0cca2801"
     }
   },
   "trades": [
@@ -703,10 +713,18 @@
       "px": 62.1765,
       "notional": 969.59,
       "trader": "0x304b67d1ecde92cdbf931b707744f0087e0a322a"
+    },
+    {
+      "t": "2026-12-07T22:50:20+00:00",
+      "action": "SHORT",
+      "coin": "HYPE",
+      "px": 58.1075,
+      "notional": 199.29,
+      "trader": "0x736dde3e0f5c588ddc53ad7f0f65667c0cca2801"
     }
   ],
   "realized_pnl": 184.48165207058872,
-  "updated": "2026-12-07T22:46:34+00:00",
+  "updated": "2026-12-07T22:50:20+00:00",
   "history": [
     {
       "t": "2026-10-18T17:04:23+00:00",
