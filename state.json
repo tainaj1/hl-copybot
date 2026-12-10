@@ -79,7 +79,19 @@
       "HYPE": -500.0
     },
     "0x0f6de061b4e35495d30aad19adb67eb8d380a743": {},
-    "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d": {},
+    "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d": {
+      "ETH": -0.0342,
+      "SOL": -0.86,
+      "SUI": -84.4,
+      "WLD": -244.2,
+      "ZRO": -72.7,
+      "STRK": -1252.9,
+      "ENA": -506.0,
+      "HYPE": 7.96,
+      "FARTCOIN": -863.5,
+      "XPL": -2088.0,
+      "MON": -6868.0
+    },
     "0x3cc1ff35f6acef01e406f2a992cb3851923237ef": {},
     "0xcb02837caaee310c178501855b63bf7f4f4b1f8b": {},
     "0x304b67d1ecde92cdbf931b707744f0087e0a322a": {
@@ -101,7 +113,7 @@
       "ETH": -500.0
     }
   },
-  "cash": 6833.930830651172,
+  "cash": 0.0,
   "positions": {
     "0x37331441dd5aba9f15110d764218d4d4dc0c649a:HYPE": {
       "coin": "HYPE",
@@ -137,6 +149,55 @@
       "entry_px": 58.1075,
       "notional": 199.2929376428824,
       "trader": "0x736dde3e0f5c588ddc53ad7f0f65667c0cca2801"
+    },
+    "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d:STRK": {
+      "coin": "STRK",
+      "qty": -25388.78270832853,
+      "entry_px": 0.03999,
+      "notional": 1015.2974205060578,
+      "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
+    },
+    "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d:WLD": {
+      "coin": "WLD",
+      "qty": -4970.369709238056,
+      "entry_px": 0.20427,
+      "notional": 1015.2974205060578,
+      "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
+    },
+    "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d:ETH": {
+      "coin": "ETH",
+      "qty": -0.6924449585719065,
+      "entry_px": 1466.25,
+      "notional": 1015.2974205060578,
+      "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
+    },
+    "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d:HYPE": {
+      "coin": "HYPE",
+      "qty": 16.206770059078444,
+      "entry_px": 62.6465,
+      "notional": 1015.2974205060578,
+      "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
+    },
+    "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d:XPL": {
+      "coin": "XPL",
+      "qty": -42401.22867012144,
+      "entry_px": 0.023945,
+      "notional": 1015.2974205060578,
+      "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
+    },
+    "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d:ENA": {
+      "coin": "ENA",
+      "qty": -10256.047482257267,
+      "entry_px": 0.098995,
+      "notional": 1015.2974205060581,
+      "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
+    },
+    "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d:SUI": {
+      "coin": "SUI",
+      "qty": -1253.625519619636,
+      "entry_px": 0.592,
+      "notional": 742.1463076148244,
+      "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
     }
   },
   "trades": [
@@ -723,10 +784,66 @@
       "pnl": 6.91,
       "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d",
       "why": "trader closed"
+    },
+    {
+      "t": "2026-12-10T11:05:16+00:00",
+      "action": "SHORT",
+      "coin": "STRK",
+      "px": 0.03999,
+      "notional": 1015.3,
+      "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
+    },
+    {
+      "t": "2026-12-10T11:05:16+00:00",
+      "action": "SHORT",
+      "coin": "WLD",
+      "px": 0.20427,
+      "notional": 1015.3,
+      "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
+    },
+    {
+      "t": "2026-12-10T11:05:16+00:00",
+      "action": "SHORT",
+      "coin": "ETH",
+      "px": 1466.25,
+      "notional": 1015.3,
+      "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
+    },
+    {
+      "t": "2026-12-10T11:05:16+00:00",
+      "action": "BUY",
+      "coin": "HYPE",
+      "px": 62.6465,
+      "notional": 1015.3,
+      "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
+    },
+    {
+      "t": "2026-12-10T11:05:16+00:00",
+      "action": "SHORT",
+      "coin": "XPL",
+      "px": 0.023945,
+      "notional": 1015.3,
+      "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
+    },
+    {
+      "t": "2026-12-10T11:05:16+00:00",
+      "action": "SHORT",
+      "coin": "ENA",
+      "px": 0.098995,
+      "notional": 1015.3,
+      "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
+    },
+    {
+      "t": "2026-12-10T11:05:16+00:00",
+      "action": "SHORT",
+      "coin": "SUI",
+      "px": 0.592,
+      "notional": 742.15,
+      "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
     }
   ],
   "realized_pnl": 939.2412496367897,
-  "updated": "2026-12-10T11:00:28+00:00",
+  "updated": "2026-12-10T11:05:17+00:00",
   "history": [
     {
       "t": "2026-10-18T17:04:23+00:00",
