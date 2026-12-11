@@ -96,9 +96,7 @@
     },
     "0x3cc1ff35f6acef01e406f2a992cb3851923237ef": {},
     "0xcb02837caaee310c178501855b63bf7f4f4b1f8b": {},
-    "0x304b67d1ecde92cdbf931b707744f0087e0a322a": {
-      "HYPE": -2380.02
-    },
+    "0x304b67d1ecde92cdbf931b707744f0087e0a322a": {},
     "0x3ea8b09da72972e953541500721803a187526da6": {
       "HYPE": 2099.84
     },
@@ -115,7 +113,7 @@
       "ETH": -500.0
     }
   },
-  "cash": 0.0,
+  "cash": 1007.6659009738989,
   "positions": {
     "0x37331441dd5aba9f15110d764218d4d4dc0c649a:HYPE": {
       "coin": "HYPE",
@@ -137,13 +135,6 @@
       "entry_px": 407.67,
       "notional": 936.5261845074115,
       "trader": "0xbe3f79ae0ab3294aaa3230c1155e912c05b6a55b"
-    },
-    "0x304b67d1ecde92cdbf931b707744f0087e0a322a:HYPE": {
-      "coin": "HYPE",
-      "qty": -15.5940775625231,
-      "entry_px": 62.1765,
-      "notional": 969.5851635662175,
-      "trader": "0x304b67d1ecde92cdbf931b707744f0087e0a322a"
     },
     "0x736dde3e0f5c588ddc53ad7f0f65667c0cca2801:HYPE": {
       "coin": "HYPE",
@@ -842,10 +833,19 @@
       "px": 0.592,
       "notional": 742.15,
       "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d"
+    },
+    {
+      "t": "2026-12-11T22:35:18+00:00",
+      "action": "COVER",
+      "coin": "HYPE",
+      "px": 59.7345,
+      "pnl": 38.08,
+      "trader": "0x304b67d1ecde92cdbf931b707744f0087e0a322a",
+      "why": "trader closed"
     }
   ],
-  "realized_pnl": 939.2412496367897,
-  "updated": "2026-12-11T22:30:23+00:00",
+  "realized_pnl": 977.3219870444711,
+  "updated": "2026-12-11T22:35:18+00:00",
   "history": [
     {
       "t": "2026-10-18T17:04:23+00:00",
