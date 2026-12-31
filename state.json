@@ -38,9 +38,10 @@
     "0xad1fb851e54c55d65d8cefe65f9e4c64a83650fd": {},
     "0xc7ccec521eed20fcddff8f95424816ac421c7d87": {},
     "0xec48794d7ad819a633471858f1ceafee1d7d1121": {
-      "HYPE": -3782.65,
+      "HYPE": -3804.91,
       "TRUMP": 10.0,
-      "MON": 1215009.0
+      "MON": 1223921.0,
+      "LIT": 265.0
     },
     "0x37331441dd5aba9f15110d764218d4d4dc0c649a": {
       "HYPE": 1500.0,
@@ -111,7 +112,7 @@
     "0xd3ee2b5bcda21d5d6febed540c09ec99537093c8": {},
     "0xccf62931d0ce55a18a5da2a6977418b121ae8d7c": {}
   },
-  "cash": 8071.777296090786,
+  "cash": 7003.617241580248,
   "positions": {
     "0x37331441dd5aba9f15110d764218d4d4dc0c649a:HYPE": {
       "coin": "HYPE",
@@ -140,6 +141,13 @@
       "entry_px": 58.1075,
       "notional": 199.2929376428824,
       "trader": "0x736dde3e0f5c588ddc53ad7f0f65667c0cca2801"
+    },
+    "0xec48794d7ad819a633471858f1ceafee1d7d1121:LIT": {
+      "coin": "LIT",
+      "qty": 432.87406974815093,
+      "entry_px": 2.4676,
+      "notional": 1068.1600545105373,
+      "trader": "0xec48794d7ad819a633471858f1ceafee1d7d1121"
     }
   },
   "trades": [
@@ -854,10 +862,18 @@
       "pnl": 74.97,
       "trader": "0xbfb849931dc8cfa08a690c435fb4e4f47906ec8d",
       "why": "trader closed"
+    },
+    {
+      "t": "2026-12-31T00:15:25+00:00",
+      "action": "BUY",
+      "coin": "LIT",
+      "px": 2.4676,
+      "notional": 1068.16,
+      "trader": "0xec48794d7ad819a633471858f1ceafee1d7d1121"
     }
   ],
   "realized_pnl": 1207.5025515101868,
-  "updated": "2026-12-31T00:10:27+00:00",
+  "updated": "2026-12-31T00:15:25+00:00",
   "history": [
     {
       "t": "2026-10-18T17:04:23+00:00",
